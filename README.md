@@ -122,10 +122,10 @@ The following diagram illustrates the production-style VPC architecture implemen
 
 ### 4. NAT Gateway
 
-![NAT Gateway](Screenshots/07-NAT-Gateway.png)
+![NAT Gateway](Screenshots/08-NAT-Gateway.png)
 
 ---
 
 ### 5. Private Route Table
 
-![Private Route Table](Screenshots/08-Private-Route-Table.png)
+![Private Route Table](Screenshots/09-Private-Route-Table.png)
