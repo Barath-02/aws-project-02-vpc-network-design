@@ -1,6 +1,7 @@
-# AWS Project 02 - Production VPC Network Design
+# 🌐 AWS Project 02 - Production VPC Network Design
 
-## Project Overview
+
+## 📌 Project Overview
 
 This project demonstrates the design and implementation of a highly available, production-style Virtual Private Cloud (VPC) architecture in Amazon Web Services (AWS).
 
@@ -8,7 +9,7 @@ The infrastructure follows cloud networking best practices by separating resourc
 
 This project was built to strengthen practical AWS networking skills and simulate how enterprise cloud environments are designed for scalability, security, and high availability.
 
-## Architecture Summary
+## 🏗️ Architecture Summary
 
 The infrastructure includes:
 
@@ -24,7 +25,7 @@ The infrastructure includes:
 - Private Route Table
 - Multi-AZ Design (ap-south-1a & ap-south-1b)
 
-## Project Objectives
+## 🎯 Project Objectives
 
 - Design a production-style AWS VPC from scratch.
 - Implement network segmentation using public and private subnets.
@@ -34,7 +35,7 @@ The infrastructure includes:
 - Apply AWS networking best practices for scalability, availability, and security.
 - Document the complete deployment process for reproducibility.
 
-## AWS Services Used
+## ☁️ AWS Services Used
 
 | AWS Service | Purpose |
 |-------------|---------|
@@ -46,7 +47,7 @@ The infrastructure includes:
 | Route Tables | Control network traffic routing |
 | Availability Zones | Improve high availability and fault tolerance |
 
-## Project Features
+## ✨ Project Features
 
 - Custom VPC with CIDR block `10.0.0.0/16`
 - Six subnets distributed across two Availability Zones
@@ -57,13 +58,13 @@ The infrastructure includes:
 - Enterprise-inspired network architecture
 - Fully documented deployment with screenshots
 
-## Architecture Diagram
+##  🖼️ Architecture Diagram
 
 The following diagram illustrates the production-style VPC architecture implemented in this project.
 
 ![AWS Project 02 Architecture](Architecture/aws-project-02-vpc-architecture.png)
 
-## Network Design
+##  🌐 Network Design
 
 ### VPC
 
@@ -84,7 +85,7 @@ The following diagram illustrates the production-style VPC architecture implemen
 | Private DB A | 10.0.21.0/24 | ap-south-1a | Database Tier |
 | Private DB B | 10.0.22.0/24 | ap-south-1b | Database Tier |
 
-## Routing Configuration
+## 🛣️ Routing Configuration
 
 ### Public Route Table
 
@@ -100,7 +101,7 @@ The following diagram illustrates the production-style VPC architecture implemen
 | 10.0.0.0/16 | Local |
 | 0.0.0.0/0 | NAT Gateway |
 
-## Deployment Screenshots
+##  📷 Deployment Screenshots
 
 ### 1. VPC
 
